@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "shuttercoach": {
+      "type": "http",
+      "url": "https://mcp.shuttercoach.app/claude/mcp"
+    }
+  }
+}

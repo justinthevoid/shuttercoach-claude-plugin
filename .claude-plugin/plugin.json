@@ -1,0 +1,12 @@
+{
+  "name": "shuttercoach",
+  "displayName": "ShutterCoach",
+  "version": "1.0.0",
+  "description": "Critique photos you took, practice the next shot, and check whether it worked.",
+  "author": {
+    "name": "ShutterCoach",
+    "url": "https://shuttercoach.app"
+  },
+  "homepage": "https://shuttercoach.app",
+  "privacyPolicyUrl": "https://shuttercoach.app/privacy/"
+}
